@@ -1,1 +1,1 @@
-![](https://github.com/Hotckiss/PlaceMe/blob/master/Architecture.svg)
+![](https://github.com/Hotckiss/PlaceMe/blob/master/Architecture.png)
