@@ -1,0 +1,1 @@
+![](https://github.com/Hotckiss/PlaceMe/blob/master/Architecture.svg)
